@@ -1,0 +1,6 @@
+credentials.json
+token.json
+captures/
+app.log
+__pycache__/
+pengumpulan/
